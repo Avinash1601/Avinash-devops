@@ -1,0 +1,7 @@
+name: Deploy Azure RG and Storage Account
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
